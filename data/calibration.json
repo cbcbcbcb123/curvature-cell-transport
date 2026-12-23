@@ -1,0 +1,87 @@
+{
+  "parameters": {
+    "B": 1.0,
+    "G": 1.0,
+    "basal_motor": 1.0,
+    "tau1_min": 60.0,
+    "tau2_min": 60.0,
+    "tau_A_min": 13.0,
+    "calcium": 1.0,
+    "L_n_um": 25.0,
+    "chord_um": 30.0,
+    "width_um": 10.0,
+    "push_nN": 0.03948022981160186,
+    "adapt_nN": 0.11,
+    "drag_body": 0.05,
+    "drag_nucleus": 0.07,
+    "mu_cap": 0.58,
+    "curvature_ref": 0.02,
+    "fold_drag": 0.2,
+    "wall_contact_turn": 0.24,
+    "tension_critical": 0.2668,
+    "tension_width": 0.002,
+    "linc_length_um": 3.0,
+    "linc_transfer": 7.3,
+    "spring_base": 0.004,
+    "spring_gain": 0.025,
+    "basal_assembly": 0.1,
+    "coop_assembly": 4.2,
+    "coop_half": 0.31,
+    "polarity_gain": 1.85,
+    "D_c": 0.14,
+    "D_a": 0.27,
+    "D_g": 4.0,
+    "hill_order": 4.0
+  },
+  "B_LMNA_scenario": 0.5,
+  "G_AAC": 0.7,
+  "basal_motor_AAC": 0.6957278836574482,
+  "anchors": {
+    "straight_um_h": 19.74011490580093,
+    "AAC_straight_basal_motor": 0.6957278836574482
+  },
+  "choice": "Single shared parameter set calibrated to Straight baseline speeds (Vehicle and AACOCF3) and evaluated across curved microchannels, perturbations, and virtual tissue networks.",
+  "screen": {
+    "L_n_um": [
+      22,
+      25
+    ],
+    "fold_drag": [
+      0.05,
+      0.125,
+      0.2
+    ],
+    "mu_cap": [
+      0.45,
+      0.58,
+      0.7
+    ],
+    "adapt_nN": [
+      0.065,
+      0.11
+    ],
+    "threshold_diagnostic_nN_um": [
+      0.264,
+      0.2668,
+      0.269,
+      0.272,
+      0.275,
+      0.28,
+      0.285,
+      0.29
+    ],
+    "physiological_tau_per_stage_min": [
+      15,
+      30,
+      45,
+      60
+    ]
+  },
+  "unmeasured": [
+    "nN drag reference scale",
+    "LINC transfer",
+    "kinetic Hill order and turnover",
+    "individual signal times",
+    "physical knockdown stiffness and drug gain"
+  ]
+}
